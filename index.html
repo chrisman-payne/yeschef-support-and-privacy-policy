@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>YesChef — Support &amp; Privacy</title>
+  <meta name="description" content="Support and Privacy Policy for the YesChef iOS cookbook app." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --crimson: #DC143C;
+      --crimson-light: #FEF6FC;
+      --text: #1d1d1f;
+      --text-secondary: #6e6e73;
+      --bg: #ffffff;
+      --card-border: rgba(127, 127, 127, 0.2);
+      --card-bg: #ffffff;
+      --card-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #f5f5f7;
+        --text-secondary: #a1a1a6;
+        --bg: #1c1c1e;
+        --card-border: rgba(255, 255, 255, 0.12);
+        --card-bg: #2c2c2e;
+        --card-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+        --crimson-light: #2c1a22;
+      }
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hero {
+      background: var(--crimson-light);
+      border-bottom: 1px solid var(--card-border);
+      padding: 56px 20px 48px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-family: 'Pacifico', cursive;
+      font-size: 2.6rem;
+      color: var(--crimson);
+      margin-bottom: 8px;
+      font-weight: 400;
+    }
+
+    .hero p {
+      color: var(--text-secondary);
+      font-size: 1.05rem;
+      max-width: 480px;
+      margin: 0 auto;
+    }
+
+    .wrap {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+      box-shadow: var(--card-shadow);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(220, 20, 60, 0.1);
+    }
+
+    .card a {
+      text-decoration: none;
+      display: block;
+    }
+
+    .card-inner {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .card-icon {
+      flex-shrink: 0;
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background: var(--crimson);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .card-icon svg {
+      width: 26px;
+      height: 26px;
+      fill: #fff;
+    }
+
+    .card-text h2 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 2px;
+    }
+
+    .card-text p {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+    }
+
+    .card-arrow {
+      margin-left: auto;
+      flex-shrink: 0;
+      color: var(--text-secondary);
+      font-size: 1.2rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px 20px 40px;
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <h1>YesChef</h1>
+    <p>Your personal cookbook for iOS &mdash; collect, cook, and share recipes with the people you love.</p>
+  </div>
+
+  <main class="wrap">
+    <div class="card">
+      <a href="./support/">
+        <div class="card-inner">
+          <div class="card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H8c0-2.21 1.79-4 4-4s4 1.79 4 4c0 .88-.36 1.68-.93 2.25z"/></svg>
+          </div>
+          <div class="card-text">
+            <h2>Support</h2>
+            <p>Get help, report bugs, or request features.</p>
+          </div>
+          <span class="card-arrow">&rsaquo;</span>
+        </div>
+      </a>
+    </div>
+
+    <div class="card">
+      <a href="./privacy/">
+        <div class="card-inner">
+          <div class="card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg>
+          </div>
+          <div class="card-text">
+            <h2>Privacy Policy</h2>
+            <p>How YesChef handles your information and privacy.</p>
+          </div>
+          <span class="card-arrow">&rsaquo;</span>
+        </div>
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    &copy; <span id="year"></span> YesChef. All rights reserved.
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

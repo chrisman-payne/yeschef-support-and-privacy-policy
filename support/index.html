@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>YesChef — Support</title>
+  <meta name="description" content="Support for the YesChef iOS cookbook app. Get help, report bugs, or request features." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --crimson: #DC143C;
+      --crimson-light: #FEF6FC;
+      --text: #1d1d1f;
+      --text-secondary: #6e6e73;
+      --bg: #ffffff;
+      --card-border: rgba(127, 127, 127, 0.2);
+      --card-bg: #ffffff;
+      --card-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+      --link: #DC143C;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #f5f5f7;
+        --text-secondary: #a1a1a6;
+        --bg: #1c1c1e;
+        --card-border: rgba(255, 255, 255, 0.12);
+        --card-bg: #2c2c2e;
+        --card-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+        --crimson-light: #2c1a22;
+        --link: #f2647e;
+      }
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .header {
+      background: var(--crimson-light);
+      border-bottom: 1px solid var(--card-border);
+      padding: 48px 20px 40px;
+      text-align: center;
+    }
+
+    .header h1 {
+      font-family: 'Pacifico', cursive;
+      font-size: 2.2rem;
+      color: var(--crimson);
+      margin-bottom: 6px;
+      font-weight: 400;
+    }
+
+    .header p {
+      color: var(--text-secondary);
+      font-size: 1rem;
+    }
+
+    .wrap {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    .back {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      color: var(--link);
+      text-decoration: none;
+      font-size: 0.95rem;
+      margin-bottom: 28px;
+    }
+
+    .back:hover { text-decoration: underline; }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+      box-shadow: var(--card-shadow);
+    }
+
+    .card h2 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+
+    .card p {
+      margin-bottom: 8px;
+      font-size: 0.95rem;
+    }
+
+    .card ul {
+      margin: 8px 0 0 20px;
+      font-size: 0.95rem;
+    }
+
+    .card li {
+      margin-bottom: 10px;
+      line-height: 1.55;
+    }
+
+    .card li strong {
+      display: block;
+      margin-bottom: 1px;
+    }
+
+    .email-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--crimson);
+      color: #fff;
+      text-decoration: none;
+      padding: 12px 24px;
+      border-radius: 12px;
+      font-size: 1rem;
+      font-weight: 500;
+      margin-top: 8px;
+      transition: opacity 0.15s ease;
+    }
+
+    .email-btn:hover { opacity: 0.88; }
+
+    .email-btn svg {
+      width: 18px;
+      height: 18px;
+      fill: #fff;
+    }
+
+    .tip {
+      background: var(--crimson-light);
+      border: 1px solid var(--card-border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-top: 14px;
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    .tip strong { color: var(--text); }
+
+    a { color: var(--link); }
+    a:hover { text-decoration: underline; }
+
+    .small {
+      color: var(--text-secondary);
+      font-size: 0.88rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px 20px 40px;
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>YesChef Support</h1>
+    <p>We&rsquo;re here to help you get the most out of YesChef.</p>
+  </div>
+
+  <main class="wrap">
+    <a class="back" href="../">&larr; Back to YesChef</a>
+
+    <!-- Contact -->
+    <div class="card">
+      <h2>Contact Us</h2>
+      <p>If you need help, have a question, or want to report a bug, reach out by email:</p>
+      <a class="email-btn" href="mailto:yeschefsupport@proton.me">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        yeschefsupport@proton.me
+      </a>
+      <div class="tip">
+        <strong>Tip:</strong> When reporting an issue, include your iOS version, device model, and a description of what you were doing when the problem occurred. Screenshots help too!
+      </div>
+    </div>
+
+    <!-- FAQ -->
+    <div class="card">
+      <h2>Common Questions</h2>
+      <ul>
+        <li>
+          <strong>My recipes aren&rsquo;t syncing across devices</strong>
+          Make sure iCloud is enabled on all your devices: go to Settings &gt; [your name] &gt; iCloud and verify that YesChef has iCloud access turned on. A stable internet connection is also required for sync.
+        </li>
+        <li>
+          <strong>I can&rsquo;t share recipes with my household</strong>
+          Both you and the other person need to be signed in to iCloud. Open YesChef, go to your Household settings, and send a fresh invite. The other person must accept the share from their device.
+        </li>
+        <li>
+          <strong>Recipe import isn&rsquo;t working from a website</strong>
+          Not all websites publish recipes in a format YesChef can read. Try using the share button in Safari or Chrome to send the page directly to YesChef. If a site consistently fails, let us know and we&rsquo;ll look into it.
+        </li>
+        <li>
+          <strong>The app won&rsquo;t open or freezes</strong>
+          Try closing YesChef completely (swipe up from the app switcher) and reopening it. If the issue persists, restart your device and make sure you&rsquo;re running the latest version from the App Store.
+        </li>
+        <li>
+          <strong>I want to delete all my data</strong>
+          Open YesChef &gt; Settings &gt; Leave YesChef. This will permanently remove all your recipes, cookbooks, shopping lists, meal plans, and other data from your device and iCloud.
+        </li>
+        <li>
+          <strong>Feature requests &amp; bug reports</strong>
+          We love hearing your ideas! Email us at the address above with your suggestion or a description of the bug. The more detail, the better.
+        </li>
+      </ul>
+    </div>
+
+    <!-- About -->
+    <div class="card">
+      <h2>About YesChef</h2>
+      <p>YesChef is a personal cookbook app for iOS. Collect recipes from the web, social media, or your own kitchen. Plan meals, build shopping lists, and cook with step-by-step guidance &mdash; all synced across your devices via iCloud.</p>
+      <p class="small" style="margin-top: 12px;">If you need help with App Store billing or refunds, Apple handles those directly. Visit <a href="https://support.apple.com/billing" target="_blank" rel="noopener">Apple Support</a> or use the Report a Problem link in your purchase confirmation email.</p>
+    </div>
+
+    <p class="small" style="margin-top: 24px;">Last updated: <span id="date"></span></p>
+  </main>
+
+  <footer>
+    &copy; <span id="year"></span> YesChef. All rights reserved.
+  </footer>
+
+  <script>
+    document.getElementById("date").textContent = new Date().toISOString().slice(0, 10);
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>YesChef — Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for the YesChef iOS cookbook app." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --crimson: #DC143C;
+      --crimson-light: #FEF6FC;
+      --text: #1d1d1f;
+      --text-secondary: #6e6e73;
+      --bg: #ffffff;
+      --card-border: rgba(127, 127, 127, 0.2);
+      --card-bg: #ffffff;
+      --card-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+      --link: #DC143C;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #f5f5f7;
+        --text-secondary: #a1a1a6;
+        --bg: #1c1c1e;
+        --card-border: rgba(255, 255, 255, 0.12);
+        --card-bg: #2c2c2e;
+        --card-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+        --crimson-light: #2c1a22;
+        --link: #f2647e;
+      }
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .header {
+      background: var(--crimson-light);
+      border-bottom: 1px solid var(--card-border);
+      padding: 48px 20px 40px;
+      text-align: center;
+    }
+
+    .header h1 {
+      font-family: 'Pacifico', cursive;
+      font-size: 2.2rem;
+      color: var(--crimson);
+      margin-bottom: 6px;
+      font-weight: 400;
+    }
+
+    .header p {
+      color: var(--text-secondary);
+      font-size: 1rem;
+    }
+
+    .wrap {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    .back {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      color: var(--link);
+      text-decoration: none;
+      font-size: 0.95rem;
+      margin-bottom: 28px;
+    }
+
+    .back:hover { text-decoration: underline; }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+      box-shadow: var(--card-shadow);
+    }
+
+    .card h2 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+
+    .card p {
+      margin-bottom: 8px;
+      font-size: 0.95rem;
+    }
+
+    .card ul {
+      margin: 8px 0 0 20px;
+      font-size: 0.95rem;
+    }
+
+    .card li {
+      margin-bottom: 8px;
+      line-height: 1.55;
+    }
+
+    a { color: var(--link); }
+    a:hover { text-decoration: underline; }
+
+    .small {
+      color: var(--text-secondary);
+      font-size: 0.88rem;
+    }
+
+    .effective-date {
+      display: inline-block;
+      background: var(--crimson-light);
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+      padding: 8px 14px;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      margin-bottom: 24px;
+    }
+
+    .effective-date strong { color: var(--text); }
+
+    footer {
+      text-align: center;
+      padding: 24px 20px 40px;
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>Privacy Policy</h1>
+    <p>YesChef for iOS</p>
+  </div>
+
+  <main class="wrap">
+    <a class="back" href="../">&larr; Back to YesChef</a>
+
+    <div class="effective-date"><strong>Effective date:</strong> <span id="date"></span></div>
+
+    <!-- Summary -->
+    <div class="card">
+      <h2>Summary</h2>
+      <p>YesChef (&ldquo;the App&rdquo;) is a personal cookbook app for iOS. We do <strong>not operate our own servers</strong> and do <strong>not collect, transmit, or sell your personal data</strong>.</p>
+      <p>Your recipes, cookbooks, shopping lists, meal plans, and other content are stored on your device and in your personal iCloud account, which is managed by Apple under <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple&rsquo;s Privacy Policy</a>.</p>
+    </div>
+
+    <!-- iCloud & CloudKit -->
+    <div class="card">
+      <h2>iCloud Storage &amp; Sync</h2>
+      <p>YesChef uses Apple&rsquo;s iCloud (CloudKit) to sync your data across your devices. This includes:</p>
+      <ul>
+        <li>Recipes, ingredients, instructions, and images</li>
+        <li>Cookbooks and collections</li>
+        <li>Shopping lists and items</li>
+        <li>Meal plans and presets</li>
+        <li>Tags and household information</li>
+      </ul>
+      <p>This data is stored in <strong>your personal iCloud account</strong>, not on servers we own or operate. Apple&rsquo;s iCloud terms and privacy policies govern how iCloud data is stored and protected.</p>
+    </div>
+
+    <!-- CloudKit Sharing -->
+    <div class="card">
+      <h2>Sharing &amp; Collaboration</h2>
+      <p>YesChef lets you share recipes, shopping lists, and other content with household members or other people you invite using iCloud Sharing.</p>
+      <p>When you share content, the invited participants can view or edit the shared items through their own iCloud account. Sharing is entirely managed through Apple&rsquo;s CloudKit sharing infrastructure. <strong>We do not have access to shared data or participant information.</strong></p>
+    </div>
+
+    <!-- Network Requests -->
+    <div class="card">
+      <h2>Network Requests</h2>
+      <p>YesChef makes network requests in the following situations, always initiated by you:</p>
+      <ul>
+        <li><strong>Recipe import:</strong> When you import a recipe from a URL, the App fetches that web page to extract recipe data. The URL you provide is not stored or shared by us.</li>
+        <li><strong>Social media import:</strong> When importing from social media, the App may contact third-party services (such as the TikTok oEmbed API) to retrieve publicly available post metadata like titles and thumbnails.</li>
+      </ul>
+      <p>These requests are made directly from your device. We do not route them through our own servers, and we do not log or collect any browsing or import activity.</p>
+    </div>
+
+    <!-- On-Device Processing -->
+    <div class="card">
+      <h2>On-Device Processing</h2>
+      <p>YesChef uses Apple&rsquo;s on-device intelligence features for tasks such as:</p>
+      <ul>
+        <li>Parsing recipe text from images (OCR)</li>
+        <li>Structuring ingredients and instructions from unformatted text</li>
+        <li>Transcribing speech from video content</li>
+      </ul>
+      <p>All of this processing happens <strong>entirely on your device</strong> using Apple&rsquo;s built-in frameworks (Foundation Models, Vision, Speech). No text, images, or audio are sent to external servers for processing.</p>
+    </div>
+
+    <!-- Information We Collect -->
+    <div class="card">
+      <h2>Information We Collect</h2>
+      <p><strong>None.</strong> We do not collect personal information, identifiers, location data, usage analytics, advertising data, or diagnostics. The App does not contain any analytics SDKs, advertising frameworks, or third-party trackers.</p>
+    </div>
+
+    <!-- Third-Party Services -->
+    <div class="card">
+      <h2>Third-Party Services</h2>
+      <p>We do not integrate third-party analytics, advertising SDKs, crash reporting tools, or tracking services of any kind.</p>
+      <p>The only third-party library used in the App is <strong>SwiftSoup</strong>, an open-source HTML parser used locally on your device for recipe extraction. It does not transmit any data.</p>
+      <p class="small" style="margin-top: 8px;">Note: Apple and the App Store may process information as part of providing the App Store, iCloud, and device services. This is governed by <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple&rsquo;s Privacy Policy</a>, not ours.</p>
+    </div>
+
+    <!-- Data Retention & Deletion -->
+    <div class="card">
+      <h2>Data Retention &amp; Deletion</h2>
+      <p>We do not store any of your data on our servers. All app data lives on your device and in your iCloud account.</p>
+      <p>You can delete your data at any time using either method:</p>
+      <ul>
+        <li><strong>In-app deletion:</strong> Open YesChef &gt; Settings &gt; Leave YesChef. This permanently removes all your recipes, cookbooks, shopping lists, meal plans, tags, and household data from your device and iCloud.</li>
+        <li><strong>Delete the app:</strong> Removing YesChef from your device deletes local data. To also remove iCloud data, go to iOS Settings &gt; [your name] &gt; iCloud &gt; Manage Storage and delete YesChef data.</li>
+      </ul>
+    </div>
+
+    <!-- Children's Privacy -->
+    <div class="card">
+      <h2>Children&rsquo;s Privacy</h2>
+      <p>YesChef is not directed at children under the age of 13. We do not knowingly collect personal information from children. Since the App does not collect personal data from any user, no special data handling for children applies.</p>
+    </div>
+
+    <!-- Changes to This Policy -->
+    <div class="card">
+      <h2>Changes to This Policy</h2>
+      <p>If we ever change how the App handles data, we will update this page and revise the effective date above. We encourage you to review this page periodically.</p>
+    </div>
+
+    <!-- Contact -->
+    <div class="card">
+      <h2>Contact</h2>
+      <p>If you have questions about this privacy policy or your data, contact us at:</p>
+      <p><a href="mailto:yeschefsupport@proton.me">yeschefsupport@proton.me</a></p>
+    </div>
+  </main>
+
+  <footer>
+    &copy; <span id="year"></span> YesChef. All rights reserved.
+  </footer>
+
+  <script>
+    document.getElementById("date").textContent = new Date().toISOString().slice(0, 10);
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
